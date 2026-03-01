@@ -1,0 +1,5 @@
+# Allow all crawlers (indexing enabled)
+User-agent: *
+Allow: /
+
+Sitemap: https://mettogeh.codinggeh.com/sitemap.xml

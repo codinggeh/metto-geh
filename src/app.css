@@ -1,0 +1,162 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-primary: #60a5fa;
+	--color-primary-light: #93c5fd;
+	--color-accent: #f59e0b;
+	--color-surface: #0a0a1a;
+	--color-surface-light: #111132;
+	--color-surface-card: rgba(255, 255, 255, 0.06);
+	--color-glass-border: rgba(255, 255, 255, 0.12);
+	--font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	overflow-x: hidden;
+}
+
+/* Scrollbar styling */
+.hide-scrollbar::-webkit-scrollbar {
+	display: none;
+}
+.hide-scrollbar {
+	-ms-overflow-style: none;
+	scrollbar-width: none;
+}
+
+::-webkit-scrollbar {
+	width: 6px;
+}
+::-webkit-scrollbar-track {
+	background: transparent;
+}
+::-webkit-scrollbar-thumb {
+	background: rgba(255, 255, 255, 0.15);
+	border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+	background: rgba(255, 255, 255, 0.25);
+}
+
+/* Glass card base */
+.glass {
+	background: rgba(255, 255, 255, 0.06);
+	backdrop-filter: blur(40px) saturate(1.5);
+	-webkit-backdrop-filter: blur(40px) saturate(1.5);
+	border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-strong {
+	background: rgba(255, 255, 255, 0.1);
+	backdrop-filter: blur(60px) saturate(1.8);
+	-webkit-backdrop-filter: blur(60px) saturate(1.8);
+	border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Weather background animations */
+@keyframes rain-fall {
+	0% {
+		transform: translateY(-100vh) translateX(0);
+		opacity: 0;
+	}
+	10% {
+		opacity: 1;
+	}
+	90% {
+		opacity: 1;
+	}
+	100% {
+		transform: translateY(100vh) translateX(-20px);
+		opacity: 0;
+	}
+}
+
+@keyframes cloud-drift {
+	0% {
+		transform: translateX(-100%);
+	}
+	100% {
+		transform: translateX(100vw);
+	}
+}
+
+@keyframes snow-fall {
+	0% {
+		transform: translateY(-10vh) rotate(0deg);
+		opacity: 0;
+	}
+	10% {
+		opacity: 1;
+	}
+	90% {
+		opacity: 0.8;
+	}
+	100% {
+		transform: translateY(100vh) rotate(360deg);
+		opacity: 0;
+	}
+}
+
+@keyframes pulse-glow {
+	0%,
+	100% {
+		opacity: 0.4;
+	}
+	50% {
+		opacity: 0.8;
+	}
+}
+
+@keyframes float {
+	0%,
+	100% {
+		transform: translateY(0px);
+	}
+	50% {
+		transform: translateY(-10px);
+	}
+}
+
+.animate-rain {
+	animation: rain-fall linear infinite;
+}
+.animate-snow {
+	animation: snow-fall linear infinite;
+}
+.animate-cloud {
+	animation: cloud-drift 30s linear infinite;
+}
+.animate-pulse-glow {
+	animation: pulse-glow 4s ease-in-out infinite;
+}
+.animate-float {
+	animation: float 6s ease-in-out infinite;
+}
+
+/* Bento grid layout */
+.bento-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 1rem;
+}
+
+@media (min-width: 768px) {
+	.bento-grid {
+		grid-template-columns: repeat(4, 1fr);
+	}
+}
+
+@media (min-width: 1280px) {
+	.bento-grid {
+		grid-template-columns: repeat(6, 1fr);
+	}
+}
+
+/* Number morphing tabular nums */
+.tabular-nums {
+	font-variant-numeric: tabular-nums;
+}
