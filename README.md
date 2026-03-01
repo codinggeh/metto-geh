@@ -6,7 +6,7 @@ A cinematic weather web application built with **SvelteKit** and the **Open-Mete
 
 ## Live Demo
 
-🌐 [mettogeh.codinggeh.com](https://mettogeh.codinggeh.com)
+🌐 [metto-geh.netlify.app](https://metto-geh.netlify.app)
 
 ## Tech Stack
 
@@ -56,7 +56,7 @@ npm run preview
 
 ## Disclaimer
 
-This is a non-commercial portfolio project. Weather data is provided by the [Open-Meteo API](https://open-meteo.com) and should not be used for critical weather decisions. See the [Disclaimer page](https://mettogeh.codinggeh.com/disclaimer) for full details.
+This is a non-commercial portfolio project. Weather data is provided by the [Open-Meteo API](https://open-meteo.com) and should not be used for critical weather decisions. See the [Disclaimer page](https://metto-geh.netlify.app/disclaimer) for full details.
 
 ## Developer
 

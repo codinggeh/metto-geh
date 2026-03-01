@@ -89,7 +89,7 @@ export const JSON_LD_WEB_APPLICATION = {
 	'@context': 'https://schema.org',
 	'@type': 'WebApplication',
 	name: 'MettoGeh',
-	url: 'https://mettogeh.codinggeh.com',
+	url: 'https://metto-geh.netlify.app',
 	description: SITE.meta.description,
 	applicationCategory: 'WeatherApplication',
 	operatingSystem: 'Web',
@@ -120,7 +120,7 @@ export const JSON_LD_WEBSITE = {
 	'@context': 'https://schema.org',
 	'@type': 'WebSite',
 	name: 'MettoGeh',
-	url: 'https://mettogeh.codinggeh.com',
+	url: 'https://metto-geh.netlify.app',
 	description: SITE.meta.description,
 	author: {
 		'@type': 'Person',

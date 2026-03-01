@@ -6,7 +6,7 @@ Sebuah aplikasi web cuaca sinematik yang dibangun dengan **SvelteKit** dan **Ope
 
 ## Demo Langsung
 
-🌐 [mettogeh.codinggeh.com](https://mettogeh.codinggeh.com)
+🌐 [metto-geh.netlify.app](https://metto-geh.netlify.app)
 
 ## Teknologi Utama
 
@@ -56,7 +56,7 @@ npm run preview
 
 ## Penafian
 
-Ini adalah proyek portofolio non-komersial. Data cuaca disediakan oleh [Open-Meteo API](https://open-meteo.com) dan tidak boleh digunakan untuk keputusan cuaca kritis. Lihat halaman [Penafian (Disclaimer)](https://mettogeh.codinggeh.com/disclaimer) untuk detail lengkap.
+Ini adalah proyek portofolio non-komersial. Data cuaca disediakan oleh [Open-Meteo API](https://open-meteo.com) dan tidak boleh digunakan untuk keputusan cuaca kritis. Lihat halaman [Penafian (Disclaimer)](https://metto-geh.netlify.app/disclaimer) untuk detail lengkap.
 
 ## Pengembang
 
